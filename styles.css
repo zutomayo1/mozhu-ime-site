@@ -1286,6 +1286,78 @@ html[data-theme="dark"] .float-pill {
   --sp-shadow: rgba(0, 0, 0, 0.8);
 }
 
+.skin-moyu {
+  --sp-bg: linear-gradient(135deg, #e6f3ee 0%, #f7fbf9 50%, #cfe8de 100%);
+  --sp-glow: radial-gradient(circle at 22% 18%, rgba(63, 191, 154, 0.42), transparent 54%);
+  --sp-win: rgba(255, 255, 255, 0.9);
+  --sp-ink: #16241f;
+  --sp-muted: #5f7a70;
+  --sp-accent: #1f8a70;
+  --sp-border: rgba(31, 138, 112, 0.22);
+  --sp-highlight: rgba(255, 255, 255, 0.92);
+  --sp-shadow: rgba(21, 92, 76, 0.42);
+}
+
+.skin-mushan {
+  --sp-bg: linear-gradient(135deg, #e8ebf8 0%, #f6f7fd 48%, #d9def5 100%);
+  --sp-glow: radial-gradient(circle at 78% 20%, rgba(74, 94, 201, 0.36), transparent 54%);
+  --sp-win: rgba(255, 255, 255, 0.9);
+  --sp-ink: #232a4a;
+  --sp-muted: #6b7398;
+  --sp-accent: #4a5ec9;
+  --sp-border: rgba(74, 94, 201, 0.22);
+  --sp-highlight: rgba(255, 255, 255, 0.94);
+  --sp-shadow: rgba(45, 56, 128, 0.4);
+}
+
+.skin-chenwu {
+  --sp-bg: linear-gradient(135deg, #e8efed 0%, #f6f9f8 50%, #d7e3df 100%);
+  --sp-glow: radial-gradient(circle at 24% 78%, rgba(127, 179, 167, 0.4), transparent 54%);
+  --sp-win: rgba(255, 255, 255, 0.88);
+  --sp-ink: #26312f;
+  --sp-muted: #6d7d79;
+  --sp-accent: #5a8a80;
+  --sp-border: rgba(90, 138, 128, 0.22);
+  --sp-highlight: rgba(255, 255, 255, 0.92);
+  --sp-shadow: rgba(53, 86, 80, 0.4);
+}
+
+.skin-qingning {
+  --sp-bg: linear-gradient(135deg, #eef7dd 0%, #f9fcef 50%, #dcebc0 100%);
+  --sp-glow: radial-gradient(circle at 18% 20%, rgba(154, 211, 74, 0.42), transparent 54%);
+  --sp-win: rgba(255, 255, 255, 0.9);
+  --sp-ink: #2c3a16;
+  --sp-muted: #74875a;
+  --sp-accent: #6aa32c;
+  --sp-border: rgba(106, 163, 44, 0.24);
+  --sp-highlight: rgba(255, 255, 255, 0.92);
+  --sp-shadow: rgba(64, 102, 24, 0.38);
+}
+
+.skin-yinhe {
+  --sp-bg: linear-gradient(140deg, #e6e9f7 0%, #f2f4ff 48%, #ced5f2 100%);
+  --sp-glow: radial-gradient(circle at 76% 24%, rgba(140, 156, 255, 0.46), transparent 54%);
+  --sp-win: rgba(255, 255, 255, 0.88);
+  --sp-ink: #1c2038;
+  --sp-muted: #6a7192;
+  --sp-accent: #5b6cff;
+  --sp-border: rgba(91, 108, 255, 0.22);
+  --sp-highlight: rgba(255, 255, 255, 0.94);
+  --sp-shadow: rgba(42, 50, 120, 0.42);
+}
+
+.skin-xuanzhi {
+  --sp-bg: linear-gradient(135deg, #f6efdf 0%, #fdfaf2 48%, #ecdcc2 100%);
+  --sp-glow: radial-gradient(circle at 80% 18%, rgba(216, 162, 94, 0.4), transparent 54%);
+  --sp-win: rgba(255, 252, 246, 0.9);
+  --sp-ink: #3a332a;
+  --sp-muted: #8a7f6e;
+  --sp-accent: #b07a3c;
+  --sp-border: rgba(176, 122, 60, 0.24);
+  --sp-highlight: rgba(255, 255, 255, 0.9);
+  --sp-shadow: rgba(122, 84, 40, 0.4);
+}
+
 .skin-meta {
   display: flex;
   align-items: baseline;

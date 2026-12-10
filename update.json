@@ -1,14 +1,14 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "released": "2026-12-10",
-  "notes": "新增托盘程序与开机启动；自定义双拼码表编辑器；八套皮肤与状态浮标；修复候选窗在 4K 下的缩放。",
+  "notes": "14 套皮肤与外观自定义；组字按音节显示分隔符；兼容组字模式修复部分应用无法输入；设置中心内置在线更新。",
   "min_version": "1.0.0",
   "downloads": [
     {
       "arch": "x64",
-      "url": "https://zutomayo1.github.io/mozhu-ime-site/download/MozhuIME-1.1.0-x64.zip",
-      "sha256": "c07e3db82ca31625ec71a52b62a11bcae7843621595d73668a998ac60a1d5ce0",
-      "size": 1012516
+      "url": "https://zutomayo1.github.io/mozhu-ime-site/download/MozhuIME-1.2.0-x64.zip",
+      "sha256": "5dd7df6f66f76181a85fb4b774876f5836682a57c21969e0f5f7f13bde6357dc",
+      "size": 1032143
     }
   ]
 }
