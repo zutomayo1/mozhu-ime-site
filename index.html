@@ -76,7 +76,7 @@
             <div class="doc-body">
               <p class="doc-line dim">本周进度：</p>
               <p class="doc-line"><span data-hero-text></span><span class="comp" data-hero-comp></span><span class="caret"></span></p>
-              <img class="cand-shot" data-hero-shot src="shots/cand-nihao.png" alt="墨竹输入法候选窗真实截图：输入 ni'hao，候选 你好、利好" width="429" height="158" hidden>
+              <img class="cand-shot" data-hero-shot src="shots/cand-nihao.png" alt="墨竹输入法候选窗真实截图：输入 ni'hao，候选 你好、利好" width="405" height="134" hidden>
               <div class="cand cand-float" data-hero-cand hidden>
                 <div class="cand-py" data-hero-py></div>
                 <div class="cand-row" data-hero-row></div>
@@ -192,7 +192,7 @@
             <h3>简繁输出</h3>
             <p>2,712 组简繁映射。</p>
           </div>
-          <img class="mini-shot" src="shots/cand-traditional.png" alt="繁体输出真实截图：输入法 显示为 輸入法" loading="lazy">
+          <img class="mini-shot" src="shots/cand-traditional-card.png" alt="繁体输出真实截图：输入法 显示为 輸入法" width="570" height="134" loading="lazy">
         </article>
 
         <article class="card glass span-4">
@@ -335,7 +335,7 @@
 
       <div class="studio">
         <div class="studio-stage glass" data-studio-stage>
-          <img class="studio-shot" data-studio-shot src="shots/skin-default.png" alt="默认皮肤候选窗，客户端真实截图" width="1182" height="158">
+          <img class="studio-shot" data-studio-shot src="shots/skin-default.png" alt="默认皮肤候选窗，客户端真实截图" width="1158" height="134">
           <p class="studio-cap"><b data-skin-name>默认</b><span>客户端真实截图</span></p>
         </div>
 
@@ -347,18 +347,6 @@
               <button type="button" data-value="1">竖排</button>
             </div>
           </div>
-          <div class="panel-group">
-            <p class="panel-label">选中样式 <span class="panel-note">默认皮肤 · 真实截图</span></p>
-            <div class="knob-thumbs" data-knobs="highlight"></div>
-          </div>
-          <div class="panel-group">
-            <p class="panel-label">候选框圆角 <span class="panel-note">0 / 13 / 30 px</span></p>
-            <div class="knob-thumbs" data-knobs="radius"></div>
-          </div>
-          <div class="panel-group">
-            <p class="panel-label">候选词字号 <span class="panel-note">12 / 16 / 24 px</span></p>
-            <div class="knob-thumbs" data-knobs="font"></div>
-          </div>
           <div class="panel-group panel-actions">
             <button class="btn btn-glass btn-sm" type="button" id="exportTheme">导出外观配置</button>
             <button class="btn btn-ghost btn-sm" type="button" id="resetTheme">恢复默认配色</button>
@@ -366,6 +354,22 @@
           <p class="panel-note">客户端「高级设置 → 配置管理」可以导出完整配置；这里只列当前选中的皮肤与排列方向。</p>
           <pre class="export" data-theme-json hidden></pre>
         </aside>
+      </div>
+
+      <!-- 外观对比：整行铺开，让三组真实截图都能看清 -->
+      <div class="appearance-strip glass">
+        <div class="appearance-row">
+          <p class="panel-label">选中样式 <span class="panel-note">默认皮肤 · 真实截图</span></p>
+          <div class="knob-thumbs" data-knobs="highlight"></div>
+        </div>
+        <div class="appearance-row">
+          <p class="panel-label">候选框圆角 <span class="panel-note">0 / 13 / 30 px</span></p>
+          <div class="knob-thumbs" data-knobs="radius"></div>
+        </div>
+        <div class="appearance-row">
+          <p class="panel-label">候选词字号 <span class="panel-note">12 / 16 / 24 px</span></p>
+          <div class="knob-thumbs" data-knobs="font"></div>
+        </div>
       </div>
       <p class="foot-note">候选窗与状态浮标为客户端真实截图（tests/window_preview.cpp 渲染）；设置页截图取自客户端自带的 resources/settings.html（离线预览模式）。</p>
     </div>
@@ -382,11 +386,11 @@
 
       <div class="settings-shots">
         <figure class="shot-card glass">
-          <img src="shots/settings-appearance.jpg" alt="客户端设置页：外观设置" loading="lazy" width="1440" height="1000">
+          <img src="shots/settings-appearance.jpg" alt="客户端设置页：外观设置" loading="lazy" width="2400" height="1667">
           <figcaption>客户端设置页 · 外观设置（离线预览模式实拍）</figcaption>
         </figure>
         <figure class="shot-card glass">
-          <img src="shots/settings-basic.jpg" alt="客户端设置页：基础设置" loading="lazy" width="1440" height="1000">
+          <img src="shots/settings-basic.jpg" alt="客户端设置页：基础设置" loading="lazy" width="2400" height="1667">
           <figcaption>客户端设置页 · 基础设置（离线预览模式实拍）</figcaption>
         </figure>
       </div>

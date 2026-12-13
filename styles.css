@@ -1,4 +1,4 @@
-﻿/* 墨竹输入法 · 官网样式
+/* 墨竹输入法 · 官网样式
    浅色炫酷：流动光晕背景 + 3D 键盘场景 + 玻璃卡片 + 渐变字。
    整页强调色走 --accent / --accent-2 / --accent-rgb，点皮肤时会整体换色。
    候选窗用 --c-* 变量驱动，颜色与 src/tip/candidate_window.cpp 里的皮肤一致。 */
@@ -1367,6 +1367,7 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
 /* ------------------------------------------------------------ 真实截图 */
 .cand-shot {
   display: block;
+  width: auto;
   max-width: 100%;
   height: auto;
   margin-top: 10px;
@@ -1394,8 +1395,9 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
   position: absolute;
   right: 12px;
   bottom: 16px;
+  /* 2x capture (MOZHU_PREVIEW_DPI=192): show it at the logical size. */
+  width: 52px;
   height: auto;
-  width: auto;
   filter: drop-shadow(0 18px 26px rgba(30, 40, 90, 0.35));
 }
 
@@ -1413,6 +1415,11 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
   border-radius: 12px;
   object-fit: cover;
   object-position: left center;
+  /* The tiles are far narrower than the bar; fade the right edge instead of
+     hard-cutting a candidate in half. */
+  filter: none;
+  -webkit-mask-image: linear-gradient(90deg, #000 80%, rgba(0, 0, 0, 0.25) 94%, transparent 100%);
+  mask-image: linear-gradient(90deg, #000 80%, rgba(0, 0, 0, 0.25) 94%, transparent 100%);
 }
 
 .studio-stage {
@@ -1460,8 +1467,9 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
 
 .settings-shots {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  /* One screenshot per row: at half width the client UI text was unreadable. */
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
   margin-bottom: 24px;
 }
 .shot-card {
@@ -1483,8 +1491,35 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
   text-align: center;
 }
 
-@media (max-width: 1040px) {
-  .settings-shots { grid-template-columns: minmax(0, 1fr); }
+/* ------------------------------------------------------ 外观对比（整行） */
+.appearance-strip {
+  display: grid;
+  gap: 18px;
+  margin-top: 18px;
+  padding: 22px 26px;
+  border-radius: 26px;
+}
+.appearance-row {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 18px;
+  align-items: center;
+}
+.appearance-row .panel-label { margin: 0; }
+.appearance-row .knob-thumbs {
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 760px) {
+  .appearance-strip { padding: 18px; }
+  .appearance-row { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .appearance-row .knob-thumbs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* A 1440 px client window squeezed into a phone card is unreadable; keep it
+     at a legible size and let the card scroll sideways instead. */
+  .shot-card { overflow-x: auto; overscroll-behavior-x: contain; }
+  .shot-card img { width: 980px; max-width: none; }
+  .shot-card figcaption::after { content: " · 左右滑动查看"; }
 }
 
 @media (prefers-reduced-motion: reduce) {
