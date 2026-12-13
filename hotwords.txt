@@ -1,0 +1,86 @@
+# Mozhu hotwords v1
+# 网络热词表：词语<TAB>拼音[<TAB>词频]
+# 拼音按音节用空格分开；不是合法音节的（yyds）按字母缩写直接上屏。
+# 保存后输入法下一次按键就会用上新词，不用重启。
+破防	po fang	40000
+内卷	nei juan	40000
+躺平	tang ping	40000
+emo	e mo	40000
+绝绝子	jue jue zi	40000
+显眼包	xian yan bao	40000
+社死	she si	35000
+打工人	da gong ren	35000
+yyds	永远的神
+xswl	笑死我了
+awsl	啊我死了
+zqsg	真情实感
+nsdd	你说得对
+dddd	懂的都懂
+u1s1	有一说一
+iren	i人
+eren	e人
+shuanq	栓Q
+babiq	芭比Q
+社牛	she niu
+社恐	she kong
+凡尔赛	fan er sai
+种草	zhong cao
+拔草	ba cao
+真香	zhen xiang
+上头	shang tou
+下头	xia tou
+干饭	gan fan
+干饭人	gan fan ren
+躺赢	tang ying
+内耗	nei hao
+摆烂	bai lan
+破圈	po quan
+出圈	chu quan
+开盒	kai he
+网暴	wang bao
+人设	ren she
+塌房	ta fang
+饭圈	fan quan
+带货	dai huo
+秒杀	miao sha
+剧本杀	ju ben sha
+密室	mi shi
+狼人杀	lang ren sha
+电竞	dian jing
+开黑	kai hei
+带节奏	dai jie zou
+多巴胺	duo ba an
+搭子	da zi
+饭搭子	fan da zi
+特种兵	te zhong bing
+情绪价值	qing xu jia zhi
+松弛感	song chi gan
+边界感	bian jie gan
+氛围感	fen wei gan
+沉浸式	chen jin shi
+预制菜	yu zhi cai
+科目三	ke mu san
+爷青回	ye qing hui
+封神	feng shen
+蚌埠住了	beng bu zhu le
+离谱	li pu
+无语子	wu yu zi
+雨女无瓜	yu nv wu gua
+小孩哥	xiao hai ge
+小孩姐	xiao hai jie
+班味	ban wei
+赛博	sai bo
+电子榨菜	dian zi zha cai
+电子木鱼	dian zi mu yu
+逛吃	guang chi
+村超	cun chao
+打卡	da ka
+摸鱼	mo yu
+卷王	juan wang
+氪金	ke jin
+非酋	fei qiu
+欧皇	ou huang
+弹幕	dan mu
+二次元	er ci yuan
+数字游民	shu zi you min
+情绪稳定	qing xu wen ding
